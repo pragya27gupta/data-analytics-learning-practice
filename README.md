@@ -3,10 +3,6 @@
 A hands-on learning repository documenting my progression through
 data analytics using Excel, SQL, Python, and Power BI.
 
-The work in this repository is based partly on concepts and exercises
-from Alex The Analyst's Data Analyst learning series. I use the
-tutorials as a learning resource and document my own practice,
-analysis, and modifications.
 
 ## Datasets
 
